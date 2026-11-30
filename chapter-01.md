@@ -85,6 +85,21 @@ That is roughly an 8-minute warm-up block, which matches the ~7–8 min the sess
 
 **Note on Ex. 1.1 (edition discrepancy).** The Revised Edition of R&L prints bar 2 of Ex. 1.1 on the same bass drum as bar 1—both on BD I (strong foot); the Original Edition prints bar 2 on BD II (weak foot). Play it as the Original Edition notates: bar 1 strong foot, bar 2 weak foot, which fits the chapter's stated purpose of isolating the weak foot. Full write-up and the running list of similar cases in [Edition notes](edition-notes.md); general edition policy in [Approach §3.2](approach.md#32-original-edition-compatibility).
 
+### Ex. 1.1 past target—accept the plateau
+
+Ex. 1.1 has two jobs: weak-foot isolation, every session, and gating Stage 2 at 90 bpm. Neither needs speed past target. Once the weak foot plays the offbeat 8ths evenly at 120 bpm or above, more bpm turns Ex. 1.1 into a single-foot speed drill. Speed is not a goal of this manual ([§1](approach.md#1-purpose-and-scope)), and an open-ended ladder on the simplest Core exercise is a source of tedium.
+
+So the default for Ex. 1.1 differs from the general "keep advancing" rule in [Approach §4](approach.md#4-the-tempo-target-and-clean-pass-rule). When Ex. 1.1 has held clean passes at or above its 120 bpm target for about two weeks, **accept the plateau** per [Approach §4 "Accepting a plateau"](approach.md#4-the-tempo-target-and-clean-pass-rule):
+
+1. Choose a maintenance bpm, a rung you have passed cleanly in several sessions. Anywhere from 120 upwards is fine; you do not need your highest-ever pass.
+2. In the Ch. 1 working state, set Ex. 1.1's `current bpm` to the maintenance bpm and its `target bpm` to the same number followed by `(plateau)`, e.g. `168 (plateau)`. Leave `unlock bpm` (90), `last pass bpm` and `last pass date` as they are.
+3. From the next session, play Ex. 1.1 for **1 minute** at the maintenance bpm, the clean-pass minimum, instead of ~2 min. Log it as normal, e.g. `1.1  168 bpm  1 min  pass  even`. Give the minute you save to whichever of Ex. 1.10 or Ex. 1.11 is weakest.
+4. Passes never raise `current bpm`. A `fail` drops it one increment and two passes bring it back to the maintenance bpm. A break drops it per [Approach §2](approach.md#2-a-sustainable-regimen) and it climbs back to the maintenance bpm the same way.
+
+This default is for Ex. 1.1 only. Ex. 1.10 and Ex. 1.11 train the 16th-note and triplet subdivisions that Stages 2 and 3 are built on, so keep climbing them past target per the general rule. When one stalls, use the [Approach §9](approach.md#9-handling-common-failure-modes) speed-plateau prescription rather than accepting the plateau.
+
+*Real-world example.* Ex. 1.1 crossed 120 bpm on 2026-09-05 and kept climbing at +4 per two passes to 172 by 2026-11-23, with no target revision along the way. On 2026-11-30 it was set to `168 (plateau)`: current 168, unlock 90, target `168 (plateau)`, last pass 172 on 2026-11-23 (until the next session's pass at 168 replaces it).
+
 ## Rotation (some sessions)
 
 Once the Core is stable (say, two weeks of consistent `pass` verdicts on Ex. 1.1, Ex. 1.10 and Ex. 1.11), you can start adding a Rotation exercise. Add *one* of the two below on a given session; do not add both on the same day. Concretely: pick one row per session, and treat it as the fourth exercise in the warm-up block—look up bpm, set metronome, set timer for ~2 min, play, log. Alternate between Ex. 1.12 and Ex. 1.13 across sessions so both get worked over time.
@@ -110,6 +125,7 @@ Ex. 1.2–1.9 are all 8th-note patterns. Ex. 1.2–1.3 vary how the 8ths are gro
 - These exercises can be played on the kit or on a practice pad—tapping the pattern on the floor is legitimate practice. See [Approach §7 "Off-kit session"](approach.md#off-kit-session) for how off-kit reps sit against the clean-pass rule and how to log them if you want to.
 - Do not neglect the accents where they are written. Even at slow tempos, an unaccented pass does not count as clean.
 - If the target bpm feels far away, that is expected. The number is a ceiling, not a schedule.
+- Once Ex. 1.1 sits comfortably past target, accept the plateau rather than chasing it upwards—see "Ex. 1.1 past target" above.
 - One Core exercise will often plateau at some bpm while the other two continue to climb—uneven advancement across the three is expected, because Ex. 1.1 (weak-foot 8ths on offbeats), Ex. 1.10 (doubled 16ths between the feet) and Ex. 1.11 (8th-note triplets between the feet) are three distinct mechanical problems. When one stalls, hold it at its stuck bpm and apply the [Approach §9](approach.md#9-handling-common-failure-modes) speed-plateau prescription—evenness-only work at current tempo for about a week—rather than forcing the next increment. Stage 2 unlock and the 120 bpm target apply per-exercise; the three do not have to move together.
 
 ## Moving on to Stage 2
