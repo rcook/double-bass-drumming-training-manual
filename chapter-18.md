@@ -51,4 +51,4 @@ Exercises 2, 4, 6, 8, 10, 11, 12, 14, 15, 16 are further triplet-doubles pattern
 
 ## Log line format
 
-Log this chapter's work with the exercise number prefixed by `18.`—for example `18.1  50 bpm  15 min  pass  even-doubles`. See [Approach §8](approach.md#8-tracking).
+Log this chapter's work with the exercise number prefixed by `18.`—for example `18.1  50 bpm  5 min  pass  even-doubles`. See [Approach §8](approach.md#8-tracking).

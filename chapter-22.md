@@ -56,4 +56,4 @@ Ex. 22.1 is a quads reference and does not need its own working bpm—play it on
 
 ## Log line format
 
-Log this chapter's work with the exercise number prefixed by `22.`—for example `22.3  50 bpm  15 min  pass  triplet-feel`. See [Approach §8](approach.md#8-tracking).
+Log this chapter's work with the exercise number prefixed by `22.`—for example `22.3  50 bpm  5 min  pass  triplet-feel`. See [Approach §8](approach.md#8-tracking).

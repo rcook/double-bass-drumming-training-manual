@@ -53,4 +53,4 @@ Warm-Ups 2, 4, 6, 7, 9, 10 and Beats 2–4, 6–8, 10–14, 16 are the remaining
 
 ## Log line format
 
-Log this chapter's work with the exercise number prefixed by `21.` and the section identifier—for example `21.w1  70 bpm  15 min  pass  balanced` for Warm-Ups exercise 1, or `21.b1  70 bpm  5 min  near  losing-feel` for Beats exercise 1. See [Approach §8](approach.md#8-tracking).
+Log this chapter's work with the exercise number prefixed by `21.` and the section identifier—for example `21.w1  70 bpm  5 min  pass  balanced` for Warm-Ups exercise 1, or `21.b1  70 bpm  5 min  near  losing-feel` for Beats exercise 1. See [Approach §8](approach.md#8-tracking).

@@ -52,4 +52,4 @@ Exercises 2, 4, 5, 6, 7, 8, 10, 11, 12, 13 are the remaining starter footings. P
 
 ## Log line format
 
-Log this chapter's work with the exercise number prefixed by `15.`—for example `15.1  70 bpm  15 min  pass  even-doubles`. See [Approach §8](approach.md#8-tracking).
+Log this chapter's work with the exercise number prefixed by `15.`—for example `15.1  70 bpm  5 min  pass  even-doubles`. See [Approach §8](approach.md#8-tracking).

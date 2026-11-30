@@ -43,4 +43,4 @@ Pick one and hold it for the 1-minute clean pass. Rotate combinations across ses
 
 ## Log line format
 
-Log this chapter's work with the combination in place of an exercise number—for example `13.5-5-3-3  50 bpm  15 min  pass  clean` or `13.7-7-7-3-tri  40 bpm  15 min  near  drifting`. See [Approach §8](approach.md#8-tracking).
+Log this chapter's work with the combination in place of an exercise number—for example `13.5-5-3-3  50 bpm  5 min  pass  clean` or `13.7-7-7-3-tri  40 bpm  5 min  near  drifting`. See [Approach §8](approach.md#8-tracking).
